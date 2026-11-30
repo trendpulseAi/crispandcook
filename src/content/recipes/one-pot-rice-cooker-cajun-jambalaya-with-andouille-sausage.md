@@ -2,7 +2,7 @@
 title: "One-Pot Rice Cooker Cajun Jambalaya with Andouille Sausage"
 description: "Make smoky, spicy Cajun jambalaya in your rice cooker in just 35 minutes with crisp andouille, tender rice, and bold Creole seasoning."
 date: 2026-11-30
-draft: true
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "American"
