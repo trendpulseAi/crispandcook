@@ -1,8 +1,8 @@
 ---
 title: "One-Pot Rice Cooker Creamy Tuscan Garlic Chicken Rice"
 description: "Make creamy garlic tuscan chicken and tender rice in your rice cooker in just 35 minutes for a rich, sun-dried tomato weeknight meal."
-date: 2026-11-19
-draft: true
+date: 2026-11-30
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "Italian-Inspired"
