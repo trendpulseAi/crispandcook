@@ -2,7 +2,7 @@
 title: "Air Fryer Crispy Chicken Shawarma Bowls with Whipped Garlic Sauce"
 description: "Crispy air fryer chicken shawarma cooks in just 16 minutes with bold warm spices, paired with a quick homemade whipped garlic sauce."
 date: 2026-11-30
-draft: true
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Middle Eastern-Inspired"
