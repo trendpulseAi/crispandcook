@@ -2,7 +2,7 @@
 title: "Air Fryer Garlic Butter Chimichurri Steak Bites and Baby Potatoes"
 description: "Tender air fryer garlic butter steak bites and crispy potatoes cook in just 12 minutes, tossed in a zesty, fresh chimichurri herb sauce."
 date: 2026-11-30
-draft: true
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "South American-Inspired"
