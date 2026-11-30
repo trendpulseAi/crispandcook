@@ -2,7 +2,7 @@
 title: "Air Fryer Crispy Baja Fish Tacos with Chipotle Lime Slaw"
 description: "Make crispy air fryer fish tacos in 10 minutes, paired with crunchy chipotle lime slaw for a fast, smoky, budget-friendly weeknight dinner."
 date: 2026-11-30
-draft: true
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Mexican-Inspired"
