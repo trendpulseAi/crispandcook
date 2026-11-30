@@ -1,8 +1,8 @@
 ---
 title: "One-Touch Rice Cooker Taiwanese Braised Pork Rice (Lu Rou Fan)"
 description: "Tender, savory-sweet pork belly simmers to rich perfection in your rice cooker in just 45 minutes for an effortless weeknight dinner."
-date: 2026-11-19
-draft: true
+date: 2026-11-30
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "Taiwanese-Inspired"
