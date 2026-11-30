@@ -1,8 +1,8 @@
 ---
 title: "Air Fryer Crispy Bang Bang Shrimp and Charred Broccoli"
 description: "Make crispy air fryer bang bang shrimp and charred broccoli in just 10 minutes, tossed in a creamy, sweet, and spicy chili sauce."
-date: 2026-11-19
-draft: true
+date: 2026-11-30
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Asian-Inspired"
