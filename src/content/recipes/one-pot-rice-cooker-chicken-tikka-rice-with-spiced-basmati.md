@@ -2,7 +2,7 @@
 title: "One-Pot Rice Cooker Chicken Tikka Rice with Spiced Basmati"
 description: "Make tender chicken tikka and spiced basmati rice together in your rice cooker in 35 minutes for a fast, savory weeknight dinner."
 date: 2026-12-01
-draft: true
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "Indian-Inspired"
