@@ -2,7 +2,7 @@
 title: "Air Fryer Greek Lemon Feta Turkey Meatballs"
 description: "Cook juicy air fryer turkey meatballs loaded with tangy feta, garlic, and fresh lemon zest in just 12 minutes for an easy weeknight dinner."
 date: 2026-12-01
-draft: true
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Mediterranean-Inspired"
