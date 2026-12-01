@@ -2,7 +2,7 @@
 title: "Air Fryer Viral Smash Burger Tacos with Special Burger Sauce"
 description: "Crisp seasoned ground beef and melted American cheese smash into warm tortillas in your air fryer in just 8 minutes with a tangy special burger sauce."
 date: 2026-12-01
-draft: true
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "American"
