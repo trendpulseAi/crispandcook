@@ -2,7 +2,7 @@
 title: "One-Pot Rice Cooker Cheesy Kimchi Fried Rice with Crispy Bacon"
 description: "Cook this savory, spicy rice cooker kimchi fried rice topped with melted cheese and crispy bacon in just 35 minutes for an effortless dinner."
 date: 2026-12-01
-draft: true
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "Korean-Inspired"
