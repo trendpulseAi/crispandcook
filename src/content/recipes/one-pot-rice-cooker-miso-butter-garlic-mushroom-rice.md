@@ -2,7 +2,7 @@
 title: "One-Pot Rice Cooker Miso Butter Garlic Mushroom Rice"
 description: "Whip up rich garlic mushroom rice in your rice cooker in 30 minutes, coated in savory white miso and melted butter for an effortless weeknight dinner."
 date: 2026-12-01
-draft: true
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "Japanese-Inspired"
