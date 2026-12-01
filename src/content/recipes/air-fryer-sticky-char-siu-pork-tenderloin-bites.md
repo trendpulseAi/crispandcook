@@ -2,7 +2,7 @@
 title: "Air Fryer Sticky Char Siu Pork Tenderloin Bites"
 description: "Cook these sticky, caramelized air fryer char siu pork bites in just 14 minutes for a savory-sweet weeknight dinner with tender meat."
 date: 2026-12-01
-draft: true
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Asian-Inspired"
