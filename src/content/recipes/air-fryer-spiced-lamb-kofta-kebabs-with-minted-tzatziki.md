@@ -2,7 +2,7 @@
 title: "Air Fryer Spiced Lamb Kofta Kebabs with Minted Tzatziki"
 description: "Juicy, spiced air fryer lamb kofta crisps in just 12 minutes, paired with a cool minted tzatziki for an easy weeknight Mediterranean dinner."
 date: 2026-12-02
-draft: true
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Middle Eastern-Inspired"
