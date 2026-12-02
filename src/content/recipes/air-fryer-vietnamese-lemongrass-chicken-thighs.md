@@ -2,7 +2,7 @@
 title: "Air Fryer Vietnamese Lemongrass Chicken Thighs"
 description: "Crisp, savory air fryer lemongrass chicken cooks in just 18 minutes with caramelized edges, fragrant garlic, and sweet fish sauce glaze."
 date: 2026-12-02
-draft: true
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Vietnamese-Inspired"
