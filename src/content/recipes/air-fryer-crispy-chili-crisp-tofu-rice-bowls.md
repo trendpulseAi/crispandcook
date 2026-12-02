@@ -2,7 +2,7 @@
 title: "Air Fryer Crispy Chili Crisp Tofu Rice Bowls"
 description: "Crispy air fryer chili crisp tofu cooks in just 15 minutes, delivering crunchy, spicy, savory cubes over warm rice with minimal cleanup."
 date: 2026-12-02
-draft: true
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Asian-Inspired"
