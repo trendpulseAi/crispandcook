@@ -2,7 +2,7 @@
 title: "One-Pot Rice Cooker Coconut Lime Shrimp and Rice"
 description: "Cook tender shrimp and creamy coconut jasmine rice with fresh lime in your rice cooker in just 25 minutes for an easy weeknight meal."
 date: 2026-12-02
-draft: true
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "Asian-Inspired"
