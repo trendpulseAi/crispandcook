@@ -2,7 +2,7 @@
 title: "One-Pot Rice Cooker Cantonese Lap Cheong and Shiitake Mushroom Rice"
 description: "Steam savory-sweet Chinese sausage and earthy mushrooms right over jasmine rice in your rice cooker for an easy 30-minute one-pot meal."
 date: 2026-12-02
-draft: true
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "Asian-Inspired"
