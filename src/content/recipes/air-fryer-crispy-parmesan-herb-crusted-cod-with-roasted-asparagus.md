@@ -2,7 +2,7 @@
 title: "Air Fryer Crispy Parmesan Herb-Crusted Cod with Roasted Asparagus"
 description: "Cook golden air fryer parmesan crusted cod and tender roasted asparagus in just 12 minutes for a fast, savory, budget-friendly weeknight dinner."
 date: 2026-12-02
-draft: true
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "American"
