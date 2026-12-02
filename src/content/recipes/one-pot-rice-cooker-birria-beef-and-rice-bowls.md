@@ -2,7 +2,7 @@
 title: "One-Pot Rice Cooker Birria Beef and Rice Bowls"
 description: "Cook tender, smoky birria beef and seasoned rice together in your rice cooker in 40 minutes for an effortless, rich weeknight dinner."
 date: 2026-12-02
-draft: true
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "Mexican-Inspired"
