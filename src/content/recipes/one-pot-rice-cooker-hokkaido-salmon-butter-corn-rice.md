@@ -1,8 +1,8 @@
 ---
 title: "One-Pot Rice Cooker Hokkaido Salmon Butter Corn Rice"
 description: "Cook savory, sweet Hokkaido salmon butter corn rice in your rice cooker in just 35 minutes for an effortless, rich one-pot weeknight meal."
-date: 2026-12-02
-draft: true
+date: 2026-12-03
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "Japanese-Inspired"
