@@ -1,8 +1,8 @@
 ---
 title: "One-Pot Rice Cooker Spanish Chorizo and Saffron Rice"
 description: "Cook smoky, garlicky rice and crisp cured sausage in just 30 minutes using your rice cooker for an effortless one-pot dinner."
-date: 2026-12-02
-draft: true
+date: 2026-12-03
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "Spanish-Inspired"
