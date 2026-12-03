@@ -1,8 +1,8 @@
 ---
 title: "Air Fryer Honey Harissa Chicken Skewers with Whipped Feta"
 description: "These spicy-sweet air fryer harissa chicken skewers cook in just 14 minutes, served over a rich, tangy whipped feta spread."
-date: 2026-12-02
-draft: true
+date: 2026-12-03
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Mediterranean-Inspired"
