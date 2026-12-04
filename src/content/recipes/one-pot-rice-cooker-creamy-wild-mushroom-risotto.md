@@ -1,8 +1,8 @@
 ---
 title: "One-Pot Rice Cooker Creamy Wild Mushroom Risotto"
 description: "Make creamy rice cooker mushroom risotto in 30 minutes for an earthy, rich garlic and parmesan dinner without standing over the stove."
-date: 2026-12-02
-draft: true
+date: 2026-12-04
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "Italian-Inspired"
