@@ -1,8 +1,8 @@
 ---
 title: "Air Fryer Crispy Pork Belly Bites with Tangy Garlic-Soy Dip"
 description: "Make crispy, savory air fryer crispy pork belly bites in 25 minutes, served with an easy, punchy garlic-soy dip for an effortless weeknight dinner."
-date: 2026-12-02
-draft: true
+date: 2026-12-04
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Asian-Inspired"
