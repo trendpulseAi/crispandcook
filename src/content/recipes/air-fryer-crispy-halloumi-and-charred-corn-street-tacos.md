@@ -1,8 +1,8 @@
 ---
 title: "Air Fryer Crispy Halloumi and Charred Corn Street Tacos"
 description: "Make crispy, salty air fryer halloumi tacos with charred sweet corn in just 12 minutes using your air fryer for an easy lunch."
-date: 2026-12-02
-draft: true
+date: 2026-12-04
+draft: false
 appliance: "Air Fryer"
 category: "Lunch"
 cuisine: "Mexican-Inspired"
