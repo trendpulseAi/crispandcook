@@ -1,8 +1,8 @@
 ---
 title: "Air Fryer Garlic Herb Butter Lamb Chops"
 description: "Cook tender air fryer garlic butter lamb chops in just 12 minutes for a rich, savory crust without smoking up your kitchen."
-date: 2026-12-02
-draft: true
+date: 2026-12-04
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Mediterranean-Inspired"
