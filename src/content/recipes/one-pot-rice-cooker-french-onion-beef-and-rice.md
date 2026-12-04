@@ -1,8 +1,8 @@
 ---
 title: "One-Pot Rice Cooker French Onion Beef and Rice"
 description: "Make savory French onion beef and rice in your rice cooker in 35 minutes using rich beef broth, caramelized soup mix, and melted cheese."
-date: 2026-12-02
-draft: true
+date: 2026-12-04
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "American"
