@@ -1,8 +1,8 @@
 ---
 title: "Air Fryer Crispy Pesto Gnocchi with Italian Sausage and Blistered Tomatoes"
 description: "Make air fryer crispy gnocchi with sausage and blistered tomatoes in 15 minutes for an easy dinner coated in savory, garlicky basil pesto."
-date: 2026-12-02
-draft: true
+date: 2026-12-04
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Italian-Inspired"
