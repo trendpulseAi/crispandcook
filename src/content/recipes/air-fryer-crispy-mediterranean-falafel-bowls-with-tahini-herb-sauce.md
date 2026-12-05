@@ -1,8 +1,8 @@
 ---
 title: "Air Fryer Crispy Mediterranean Falafel Bowls with Tahini Herb Sauce"
 description: "Whip up these air fryer falafel bowls in just 12 minutes for a crisp, herb-packed Mediterranean dinner coated in rich garlic tahini."
-date: 2026-12-03
-draft: true
+date: 2026-12-05
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Mediterranean-Inspired"
