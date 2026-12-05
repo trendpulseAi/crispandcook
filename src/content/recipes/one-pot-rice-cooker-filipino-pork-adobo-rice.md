@@ -1,8 +1,8 @@
 ---
 title: "One-Pot Rice Cooker Filipino Pork Adobo Rice"
 description: "Cook savory, tangy Filipino pork adobo rice in your rice cooker in just 40 minutes for an easy, budget-friendly one-pot dinner."
-date: 2026-12-02
-draft: true
+date: 2026-12-05
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "Asian-Inspired"
