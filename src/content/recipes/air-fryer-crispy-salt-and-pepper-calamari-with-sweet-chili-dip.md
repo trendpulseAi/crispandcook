@@ -1,8 +1,8 @@
 ---
 title: "Air Fryer Crispy Salt and Pepper Calamari with Sweet Chili Dip"
 description: "Make crispy air fryer salt and pepper calamari in 10 minutes with a spicy, savory cornstarch coating and easy sweet chili dip."
-date: 2026-12-02
-draft: true
+date: 2026-12-05
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Asian-Inspired"
