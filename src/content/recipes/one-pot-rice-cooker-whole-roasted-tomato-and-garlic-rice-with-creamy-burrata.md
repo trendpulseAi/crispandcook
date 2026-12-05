@@ -1,8 +1,8 @@
 ---
 title: "One-Pot Rice Cooker Whole Roasted Tomato and Garlic Rice with Creamy Burrata"
 description: "Cook this savory garlic and herb rice topped with melted burrata in your rice cooker in 35 minutes for an effortless weeknight dinner."
-date: 2026-12-02
-draft: true
+date: 2026-12-05
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "Italian-Inspired"
