@@ -1,8 +1,8 @@
 ---
 title: "Air Fryer Crispy Rice Paper Beef Dumplings"
 description: "Crispy air fryer rice paper dumplings cook in just 12 minutes, delivering a shatteringly crunchy shell packed with savory, ginger-garlic ground beef."
-date: 2026-12-02
-draft: true
+date: 2026-12-05
+draft: false
 appliance: "Air Fryer"
 category: "Dinner"
 cuisine: "Asian-Inspired"
