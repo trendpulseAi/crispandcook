@@ -1,8 +1,8 @@
 ---
 title: "One-Pot Rice Cooker Cheesy Korean Dakgalbi Chicken and Rice"
 description: "Cook spicy-sweet Korean chicken and rice topped with melted cheese in 35 minutes using your rice cooker for fast weeknight cleanup."
-date: 2026-12-02
-draft: true
+date: 2026-12-05
+draft: false
 appliance: "Rice Cooker"
 category: "Dinner"
 cuisine: "Korean-Inspired"
